@@ -42,6 +42,7 @@ export const enum Errors {
   DuplicateRegExpFlag,
   AccessorWrongArgs,
   BadSetterRestParameter,
+  SetterTrailingComma,
   DeclNoName,
   StrictFunctionName,
   RestMissingArg,
@@ -252,6 +253,8 @@ const errorMessages: {
   [Errors.AccessorWrongArgs]: "%0 functions must have exactly %1 argument%2",
   [Errors.BadSetterRestParameter]:
     "Setter function argument must not be a rest parameter",
+  [Errors.SetterTrailingComma]:
+    "Setter function argument must not be followed by a trailing comma",
   [Errors.DeclNoName]: "%0 declaration must have a name in this context",
   [Errors.StrictFunctionName]:
     "Function name may not contain any reserved words or be eval or arguments in strict mode",

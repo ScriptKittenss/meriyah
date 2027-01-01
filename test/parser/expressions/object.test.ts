@@ -978,6 +978,15 @@ describe("Expressions - Object", () => {
     "class A { static #f(= 1) {} }",
   ]);
 
+  fail("Expressions - Object - setter parameter with a trailing comma", [
+    "({ set a(b,) {} })",
+    "({ set a([b] = c,) {} })",
+    "({ set 'a'(b , ) {} })",
+    "class A { set a(b,) {} }",
+    "class A { static set [a](b,) {} }",
+    "class A { set #a({ b },) {} }",
+  ]);
+
   fail("Expressions - Object (fail)", [
     "({a: 1, b: [c].d} = e)",
     '({a() {}, "b": {}.c} = d)',

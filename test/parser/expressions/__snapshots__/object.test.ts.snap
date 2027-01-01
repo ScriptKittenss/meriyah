@@ -31582,3 +31582,39 @@ exports[`Expressions - Object Expressions - Object (fail) ({[k]: [a] = b ?? c ??
 > 1 | ({[k]: [a] = b ?? c ??= d})
     |        ^^^^^^^^^^^^ Invalid left-hand side in assignment"
 `;
+
+exports[`Expressions - Object Expressions - Object - setter parameter with a trailing comma ({ set a(b,) {} }) 1`] = `
+"SyntaxError [1:10-1:11]: Setter function argument must not be followed by a trailing comma
+> 1 | ({ set a(b,) {} })
+    |           ^ Setter function argument must not be followed by a trailing comma"
+`;
+
+exports[`Expressions - Object Expressions - Object - setter parameter with a trailing comma ({ set a([b] = c,) {} }) 1`] = `
+"SyntaxError [1:16-1:17]: Setter function argument must not be followed by a trailing comma
+> 1 | ({ set a([b] = c,) {} })
+    |                 ^ Setter function argument must not be followed by a trailing comma"
+`;
+
+exports[`Expressions - Object Expressions - Object - setter parameter with a trailing comma ({ set 'a'(b , ) {} }) 1`] = `
+"SyntaxError [1:13-1:14]: Setter function argument must not be followed by a trailing comma
+> 1 | ({ set 'a'(b , ) {} })
+    |              ^ Setter function argument must not be followed by a trailing comma"
+`;
+
+exports[`Expressions - Object Expressions - Object - setter parameter with a trailing comma class A { set a(b,) {} } 1`] = `
+"SyntaxError [1:17-1:18]: Setter function argument must not be followed by a trailing comma
+> 1 | class A { set a(b,) {} }
+    |                  ^ Setter function argument must not be followed by a trailing comma"
+`;
+
+exports[`Expressions - Object Expressions - Object - setter parameter with a trailing comma class A { static set [a](b,) {} } 1`] = `
+"SyntaxError [1:26-1:27]: Setter function argument must not be followed by a trailing comma
+> 1 | class A { static set [a](b,) {} }
+    |                           ^ Setter function argument must not be followed by a trailing comma"
+`;
+
+exports[`Expressions - Object Expressions - Object - setter parameter with a trailing comma class A { set #a({ b },) {} } 1`] = `
+"SyntaxError [1:22-1:23]: Setter function argument must not be followed by a trailing comma
+> 1 | class A { set #a({ b },) {} }
+    |                       ^ Setter function argument must not be followed by a trailing comma"
+`;

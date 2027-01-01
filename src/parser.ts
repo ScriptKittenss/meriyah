@@ -10199,8 +10199,18 @@ function parseMethodFormals(
 
     params.push(left as any);
 
-    if (!consumeOpt(parser, context, Token.Comma)) break;
+    if (parser.getToken() !== Token.Comma) break;
+    const commaStart = parser.tokenStart;
+    nextToken(parser, context);
     if (parser.getToken() === Token.RightParen) {
+      // A setter takes exactly one parameter with no trailing comma after it
+      if (kind & PropertyKind.Setter) {
+        throw new ParseError(
+          commaStart,
+          parser.startPosition,
+          Errors.SetterTrailingComma,
+        );
+      }
       // allow the trailing comma
       break;
     }
