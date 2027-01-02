@@ -264,6 +264,9 @@ describe("Module - Import", () => {
     { code: 'import * as yield from "a"', options: { sourceType: "module" } },
     { code: 'import a, * as let from "a"', options: { sourceType: "module" } },
     { code: 'import yield, {b} from "a"', options: { sourceType: "module" } },
+    // The error is at `import`, not at the next token
+    'import a from "b";',
+    'import\n"a";',
     '{import {x} from "y";}',
     { code: '{import {x} from "y";}', options: { sourceType: "module" } },
     'function f(){import {x} from "y";}',

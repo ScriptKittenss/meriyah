@@ -421,8 +421,9 @@ function parseStatementListItem(
     case Token.ExportKeyword:
       parser.report(Errors.InvalidImportExportSloppy, "export");
     // ImportDeclaration
-    case Token.ImportKeyword:
+    case Token.ImportKeyword: {
       nextToken(parser, context);
+      const importEnd = parser.startPosition;
       switch (parser.getToken()) {
         case Token.LeftParen:
           return parseImportCallDeclaration(
@@ -439,8 +440,14 @@ function parseStatementListItem(
             start,
           );
         default:
-          parser.report(Errors.InvalidImportExportSloppy, "import");
+          throw new ParseError(
+            start,
+            importEnd,
+            Errors.InvalidImportExportSloppy,
+            "import",
+          );
       }
+    }
     //   async [no LineTerminator here] AsyncArrowBindingIdentifier ...
     //   async [no LineTerminator here] ArrowFormalParameters ...
     case Token.AsyncKeyword:

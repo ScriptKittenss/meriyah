@@ -793,9 +793,9 @@ exports[`Optional chaining Expressions - Optional chaining (fail) const o = { ta
 `;
 
 exports[`Optional chaining Expressions - Optional chaining (fail) import?.("foo") 1`] = `
-"SyntaxError [1:6-1:8]: The import keyword can only be used with the module goal
+"SyntaxError [1:0-1:6]: The import keyword can only be used with the module goal
 > 1 | import?.("foo")
-    |       ^^ The import keyword can only be used with the module goal"
+    | ^^^^^^ The import keyword can only be used with the module goal"
 `;
 
 exports[`Optional chaining Expressions - Optional chaining (fail) new new class {}()?.constructor?.(); 1`] = `

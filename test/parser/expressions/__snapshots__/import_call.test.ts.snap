@@ -37,9 +37,9 @@ exports[`ImportCall Import call (fail) import( 1`] = `
 `;
 
 exports[`ImportCall Import call (fail) import) 1`] = `
-"SyntaxError [1:6-1:7]: The import keyword can only be used with the module goal
+"SyntaxError [1:0-1:6]: The import keyword can only be used with the module goal
 > 1 | import)
-    |       ^ The import keyword can only be used with the module goal"
+    | ^^^^^^ The import keyword can only be used with the module goal"
 `;
 
 exports[`ImportCall Import call (fail) import() 1`] = `
@@ -61,45 +61,45 @@ exports[`ImportCall Import call (fail) import("x"] 1`] = `
 `;
 
 exports[`ImportCall Import call (fail) import["x") 1`] = `
-"SyntaxError [1:6-1:7]: The import keyword can only be used with the module goal
+"SyntaxError [1:0-1:6]: The import keyword can only be used with the module goal
 > 1 | import["x")
-    |       ^ The import keyword can only be used with the module goal"
+    | ^^^^^^ The import keyword can only be used with the module goal"
 `;
 
 exports[`ImportCall Import call (fail) import = x 1`] = `
-"SyntaxError [1:7-1:8]: The import keyword can only be used with the module goal
+"SyntaxError [1:0-1:6]: The import keyword can only be used with the module goal
 > 1 | import = x
-    |        ^ The import keyword can only be used with the module goal"
+    | ^^^^^^ The import keyword can only be used with the module goal"
 `;
 
 exports[`ImportCall Import call (fail) import[ 1`] = `
-"SyntaxError [1:6-1:7]: The import keyword can only be used with the module goal
+"SyntaxError [1:0-1:6]: The import keyword can only be used with the module goal
 > 1 | import[
-    |       ^ The import keyword can only be used with the module goal"
+    | ^^^^^^ The import keyword can only be used with the module goal"
 `;
 
 exports[`ImportCall Import call (fail) import[] 1`] = `
-"SyntaxError [1:6-1:7]: The import keyword can only be used with the module goal
+"SyntaxError [1:0-1:6]: The import keyword can only be used with the module goal
 > 1 | import[]
-    |       ^ The import keyword can only be used with the module goal"
+    | ^^^^^^ The import keyword can only be used with the module goal"
 `;
 
 exports[`ImportCall Import call (fail) import] 1`] = `
-"SyntaxError [1:6-1:7]: The import keyword can only be used with the module goal
+"SyntaxError [1:0-1:6]: The import keyword can only be used with the module goal
 > 1 | import]
-    |       ^ The import keyword can only be used with the module goal"
+    | ^^^^^^ The import keyword can only be used with the module goal"
 `;
 
 exports[`ImportCall Import call (fail) import[x] 1`] = `
-"SyntaxError [1:6-1:7]: The import keyword can only be used with the module goal
+"SyntaxError [1:0-1:6]: The import keyword can only be used with the module goal
 > 1 | import[x]
-    |       ^ The import keyword can only be used with the module goal"
+    | ^^^^^^ The import keyword can only be used with the module goal"
 `;
 
 exports[`ImportCall Import call (fail) import{ 1`] = `
-"SyntaxError [1:6-1:7]: The import keyword can only be used with the module goal
+"SyntaxError [1:0-1:6]: The import keyword can only be used with the module goal
 > 1 | import{
-    |       ^ The import keyword can only be used with the module goal"
+    | ^^^^^^ The import keyword can only be used with the module goal"
 `;
 
 exports[`ImportCall Import call (fail) import[] 2`] = `
@@ -133,9 +133,9 @@ exports[`ImportCall Import call (fail) import{x 1`] = `
 `;
 
 exports[`ImportCall Import call (fail) import{x} 1`] = `
-"SyntaxError [1:6-1:7]: The import keyword can only be used with the module goal
+"SyntaxError [1:0-1:6]: The import keyword can only be used with the module goal
 > 1 | import{x}
-    |       ^ The import keyword can only be used with the module goal"
+    | ^^^^^^ The import keyword can only be used with the module goal"
 `;
 
 exports[`ImportCall Import call (fail) import(...y) 1`] = `
@@ -169,21 +169,21 @@ exports[`ImportCall Import call (fail) [import] 1`] = `
 `;
 
 exports[`ImportCall Import call (fail) {import} 1`] = `
-"SyntaxError [1:7-1:8]: The import keyword can only be used with the module goal
+"SyntaxError [1:1-1:7]: The import keyword can only be used with the module goal
 > 1 | {import}
-    |        ^ The import keyword can only be used with the module goal"
+    |  ^^^^^^ The import keyword can only be used with the module goal"
 `;
 
 exports[`ImportCall Import call (fail) import+ 1`] = `
-"SyntaxError [1:6-1:7]: The import keyword can only be used with the module goal
+"SyntaxError [1:0-1:6]: The import keyword can only be used with the module goal
 > 1 | import+
-    |       ^ The import keyword can only be used with the module goal"
+    | ^^^^^^ The import keyword can only be used with the module goal"
 `;
 
 exports[`ImportCall Import call (fail) import = 1 1`] = `
-"SyntaxError [1:7-1:8]: The import keyword can only be used with the module goal
+"SyntaxError [1:0-1:6]: The import keyword can only be used with the module goal
 > 1 | import = 1
-    |        ^ The import keyword can only be used with the module goal"
+    | ^^^^^^ The import keyword can only be used with the module goal"
 `;
 
 exports[`ImportCall Import call (fail) import.wat 1`] = `
