@@ -122,6 +122,8 @@ export function convertTokenType(t: Token): string {
     case Token.TemplateSpan:
     case Token.Template:
       return "TemplateLiteral";
+    case Token.JSXText:
+      return "JSXText";
     default:
       if ((t & Token.IsIdentifier) === Token.IsIdentifier) return "Identifier";
       if ((t & Token.Keyword) === Token.Keyword) return "Keyword";
